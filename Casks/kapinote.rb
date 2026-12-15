@@ -1,6 +1,6 @@
 cask "kapinote" do
-  version "0.13.1"
-  sha256 "a8b9cc99b6d42b7c4652fc669c37914a9e4dc3471aee88058e8a28101c8498d1"
+  version "0.14.0"
+  sha256 "1aea37c0b31cc2033505496faabf6fe8b458f6ec85fe4dd50c601849de2dc7ba"
 
   url "https://dl.kapinote.com/v#{version}/Kapinote_#{version}_aarch64.dmg"
   name "Kapinote"
